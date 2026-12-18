@@ -1,0 +1,158 @@
+.cart-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f8f8f8;
+}
+
+.cart-page h1 {
+  text-align: center;
+  color: #e23744;
+  margin-bottom: 30px;
+}
+
+.cart-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.cart-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.cart-card img {
+  width: 160px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.cart-details h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.cart-details p {
+  margin: 8px 0;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 15px 0;
+}
+
+.quantity-controls button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  background: #e23744;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.quantity-controls span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.remove-btn {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  line-height: 2;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.clear-btn,
+.order-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.clear-btn {
+  background: #333;
+}
+
+.order-btn {
+  background: #e23744;
+}
+
+.empty-cart {
+  text-align: center;
+  background: white;
+  padding: 60px 20px;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .cart-card {
+    flex-direction: column;
+  }
+
+  .cart-card img {
+    width: 100%;
+  }
+}
+/* UPI Payment Section */
+
+.payment-section {
+  background: white;
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 450px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.payment-section h2 {
+  color: #e23744;
+  margin-bottom: 15px;
+}
+
+.payment-section h3 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: white;
+}
+
+.payment-section p {
+  color: #555;
+  margin-top: 12px;
+  font-size: 15px;
+}

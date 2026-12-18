@@ -1,0 +1,121 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 15px 5%;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.10);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Zomato Logo */
+.company-logo {
+  text-decoration: none;
+}
+
+.company-logo h1 {
+  font-size: 38px;
+  font-weight: bold;
+  color: #e23744;
+  letter-spacing: -2px;
+}
+
+/* Navigation Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* Navigation Links */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #444444;
+  font-size: 17px;
+  font-weight: 500;
+  padding: 12px 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* Icons */
+.nav-icon {
+  font-size: 22px;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #e23744;
+  background: #fff0f1;
+  transform: translateY(-2px);
+}
+
+/* Cart Count */
+.cart-link {
+  position: relative;
+}
+
+.cart-count {
+  background: #e23744;
+  color: white;
+  font-size: 12px;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3px;
+}
+
+/* Main Content */
+.main-content {
+  width: 100%;
+  min-height: calc(100vh - 85px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .company-logo h1 {
+    font-size: 32px;
+  }
+}

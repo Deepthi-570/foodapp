@@ -1,0 +1,139 @@
+.about-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 5%;
+  background-color: #fffafa;
+  font-family: Arial, sans-serif;
+}
+
+
+/* About Section */
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 45px 0;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  color: #e23744;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #555;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Mission and Vision */
+.mission-section {
+  display: flex;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.mission-card {
+  flex: 1;
+  background-color: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.mission-card h2 {
+  color: #e23744;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Why Choose Us */
+.choose-section {
+  text-align: center;
+  margin: 45px 0;
+}
+
+.choose-section h2 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.choose-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.choose-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.choose-card h3 {
+  color: #e23744;
+  margin-bottom: 15px;
+}
+
+.choose-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Contact */
+.contact-section {
+  background-color: #e23744;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.contact-section h2 {
+  margin-bottom: 15px;
+}
+
+.contact-section p {
+  margin: 10px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+  .about-section,
+  .mission-section {
+    flex-direction: column;
+  }
+
+  .choose-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-header h1 {
+    font-size: 32px;
+  }
+}
